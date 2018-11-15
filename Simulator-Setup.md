@@ -3,7 +3,7 @@
 ## Computer Setup (I know this works)
 1. Ubuntu 16.04
 2. ROS Kinetic
-3. Gazebo 7 or 9. (7 more stable.)
+3. Gazebo 7 or 9 (7 more stable)
 
 
 ## Get the simulator and install it.
