@@ -12,5 +12,5 @@
 
 ## Trying the simulator to see if works
 1. Get our main code repo. `https://github.com/CMU-AUV/tartan-sub`
-2. `roslaunch tartan-sub simulator_uuv.launch` 
+2. `cd ~/catkin_ws/src/tartan-sub/simulator_launch`   `roslaunch simulator_uuv.launch` 
 
