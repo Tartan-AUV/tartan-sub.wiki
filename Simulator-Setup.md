@@ -14,5 +14,5 @@
 
 ## Trying the simulator to see if works
 1. `cd ~/catkin_ws/src/tartan-sub/simulator_launch`   
-2. `roslaunch simulator_uuv.launch` 
+2. `roslaunch qualify.launch` 
 
