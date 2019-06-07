@@ -7,7 +7,7 @@
 
 ## Get the simulator and install it.
 1. In our terminal `cd ~`
-2. `git clone https://github.com/CMU-AUV/tartan-sub`
+2. `git clone https://github.com/tartan-AUV/tartan-sub`
 3. `cd tartan-sub/simulation-essentials/`
 4. `chmod +x simulator_install.sh`
 5. `./simulator_install.sh`
