@@ -46,7 +46,7 @@ Replace the classes.txt with this:
 
 2. It will ask for the folder where all the images are stored. Just put the name of the folder you created in step 2. 
 
-3. It will start loading the images. You can draw bounding boxes with by dragging the mouse.
+3. It will start loading the images. You can draw bounding boxes with by dragging the mouse. Please look at here to see the exact labels for images [Link to the labels](https://drive.google.com/drive/u/2/folders/1aE6LDj4y2a6qUKNdT0ftyO_DeLdg5sij)
 
 4. Draw the bounding boxes for the classes present. So if 2 objects are present draw 2 boxes. Skip the frames which don't have anything useful. On the top right you can select which label you want to place. 
 
@@ -61,6 +61,8 @@ Replace the classes.txt with this:
 2. Upload the zip files of `Yolo-Annotation-Tool-New-/Images/left_log5` and `Yolo-Annotation-Tool-New-/Labels/left_log5`
 
 Move to the next video.
+
+
 
 
 
