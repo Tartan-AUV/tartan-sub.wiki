@@ -14,6 +14,8 @@ You will probably have to install this:
 
 Replace the classes.txt with this:
 
+> Follow the exact order and caps.
+
 `Vet`
 
 `asw`
@@ -32,9 +34,33 @@ Replace the classes.txt with this:
 
 3. Copy the video to `Yolo-Annotation-Tool-New-/Images/NAME_OF_FOLDER_CREATED_IN_STEP_2` 
 
-4. Generate Images from the video: `ffmpeg -i left_log5.avi -r 2.5 output_%04d.jpg`
+4. Generate Images from the video (PAY ATTENTION TO VIDEO NAME): 
+
+`ffmpeg -i left_log5.avi -r 2.5 NAME OF VIDEO SMALL CAPS_%04d.jpg`
+
+`ffmpeg -i left_log5.avi -r 2.5 left_log5_%04d.jpg`
 
 # Running the tool.
+
+1. Now run the tool with: `python main.py`
+
+2. It will ask for the folder where all the images are stored. Just put the name of the folder you created in step 2. 
+
+3. It will start loading the images. You can draw bounding boxes with by dragging the mouse.
+
+4. Draw the bounding boxes for the classes present. So if 2 objects are present draw 2 boxes. Skip the frames which don't have anything useful. On the top right you can select which label you want to place. 
+
+5. You can delete labels you marked incorrectly. You can also press `Esc` to reinitialize the bounding box.
+
+6. Quit the GUI once you are done.
+
+# Uploading the data:
+
+1. Create a folder with the name of the video in [Labeled Video Drive](https://drive.google.com/drive/u/2/folders/1l35Z3jnKUSQKLn9KLlePfiaB_M9BSM9k)
+
+2. Upload the zip files of `Yolo-Annotation-Tool-New-/Images/left_log5` and `Yolo-Annotation-Tool-New-/Labels/left_log5`
+
+Move to the next video.
 
 
 
