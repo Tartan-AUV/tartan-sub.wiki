@@ -3,7 +3,7 @@ We are going to be using this tool to annotate the videos:
 
 [Annotation Tool](https://github.com/ManivannanMurugavel/Yolo-Annotation-Tool-New-.git)
 
-`https://github.com/ManivannanMurugavel/Yolo-Annotation-Tool-New-.git`
+git clone `https://github.com/ManivannanMurugavel/Yolo-Annotation-Tool-New-.git`
 
 `cd Yolo-Annotation-Tool-New-`
 
