@@ -28,9 +28,15 @@ Replace the classes.txt with this:
 
 [Drive link](https://drive.google.com/drive/u/2/folders/14t5AFiSBIkr8ETNFAUTsJQ9d9i1cJFdt)
 
-1. Download a video which doesn't have a folder in LabeledVideos folder. 
+1. Download a video which doesn't have a folder in Labeled Videos folder. 
 
-2. Make a folder in `Yolo-Annotation-Tool-New-/Images/``Yolo-Annotation-Tool-New-/Labels/` and  with the same name as video. 
+2. Make a folder in 
+
+`Yolo-Annotation-Tool-New-/Images/`
+
+`Yolo-Annotation-Tool-New-/Labels/` 
+
+with the same name as video. 
 
 3. Copy the video to `Yolo-Annotation-Tool-New-/Images/NAME_OF_FOLDER_CREATED_IN_STEP_2` 
 
