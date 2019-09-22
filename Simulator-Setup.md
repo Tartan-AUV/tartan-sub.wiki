@@ -25,3 +25,36 @@
 2. `source devel/setup.bash`
 3. `roslaunch tartan-sub qualify.launch` 
 
+## Fixing camera angle of the simulator
+```
+
+
+diff --git a/uuv_descriptions/urdf/rexrov_sensors.xacro b/uuv_descriptions/urdf/rexrov_sensors.xacro
+
+index 331f10e..102e43f 100644
+
+--- a/uuv_descriptions/urdf/rexrov_sensors.xacro
+
++++ b/uuv_descriptions/urdf/rexrov_sensors.xacro
+
+@@ -46,7 +46,7 @@
+
+ 
+
+   <!-- Mount a camera -->
+
+   <xacro:default_camera namespace="${namespace}" parent_link="${namespace}/base_link" suffix="">
+
+-    <origin xyz="1.15 0 0.4" rpy="0 0.6 0"/>
+
++    <origin xyz="1.15 0 0.4" rpy="0 0 0"/>
+
+   </xacro:default_camera>
+
+ 
+
+   <xacro:default_camera namespace="${namespace}" parent_link="${namespace}/base_link" suffix="right">
+
+
+```
+
