@@ -15,7 +15,7 @@
 7. `cd ..` 
 8. `catkin_make`
 9. `cd src`
-10 `sudo pip install pymap3d`
+10. `sudo pip install pymap3d`
 11. `git clone https://github.com/uuvsimulator/uuv_simulator.git`
 12. `cd tartan-sub/simulation-essentials/`
 13. `chmod +x simulator_install.sh`
