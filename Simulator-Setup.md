@@ -15,10 +15,11 @@
 7. `cd ..` 
 8. `catkin_make`
 9. `cd src`
-10. `git clone https://github.com/uuvsimulator/uuv_simulator.git`
-11. `cd tartan-sub/simulation-essentials/`
-12. `chmod +x simulator_install.sh`
-13. `./simulator_install.sh` (change all the melodic to kinetic if you are using kinetic)
+10 `sudo pip install pymap3d`
+11. `git clone https://github.com/uuvsimulator/uuv_simulator.git`
+12. `cd tartan-sub/simulation-essentials/`
+13. `chmod +x simulator_install.sh`
+14. `./simulator_install.sh` (change all the melodic to kinetic if you are using kinetic)
 
 ## Trying the simulator to see if works
 1. `cd ~/catkin_ws`
